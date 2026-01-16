@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="Tocaciu_NiculinaLarisa_Lab11.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:Tocaciu_NiculinaLarisa_Lab11"
+    Shell.FlyoutBehavior="Disabled">
+
+    <TabBar>
+        <ShellContent
+            Title="Shopping Lists"
+            ContentTemplate="{DataTemplate local:ListEntryPage}"
+            Route="ListEntryPage" />
+
+        <ShellContent
+            Title="Products"
+            ContentTemplate="{DataTemplate local:ProductListPage}"
+            Route="ProductListPage" />
+    </TabBar>
+
+</Shell>
